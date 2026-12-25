@@ -1,0 +1,6 @@
+{
+  "name": "Nifty AI Pro Max",
+  "description": "Indian index options analysis, Nifty 50 stock scanner, paper trading simulator, research suite, membership, referrals, and admin console with strict Demo and Live mode separation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
